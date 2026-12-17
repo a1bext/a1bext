@@ -1,22 +1,19 @@
-# Hi there, I'm Albert Jaison 👋
+# Hi, I'm Albert Jaison
 
-I am a Computer Science and Engineering student and a full-stack developer. I enjoy building clean, scalable applications, exploring Linux environments, and continuously learning new technologies. 
+I'm a Computer Science and Engineering student graduating in 2029. I build APIs in Java and JavaScript and desktop tools in Python. I'm looking for a **Summer 2027 backend or software engineering internship**.
 
-### 💻 Tech Stack
-*   **Languages:** Python, JavaScript
-*   **Frontend & Mobile:** React, React Native
-*   **Backend & Data:** Node.js, MongoDB
-*   **Systems & Infrastructure:** Linux (Fedora), AWS
+## Selected projects
 
----
+### [Campus Care](https://github.com/a1bext/campus-care)
 
-### 📈 GitHub Activity
+Students report campus issues and follow their progress. Administrators assign work to campus teams and record resolutions. The Express API checks who owns each report, even when a student requests it directly by ID.
 
-<div align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=albertjaison18&show_icons=true&theme=radical&hide_border=true"/>
-</div>
+[See the 14 integration tests](https://github.com/a1bext/campus-care/blob/main/server/test/api.test.js), including checks for student privacy and administrator permissions.
 
----
+### [Task Manager API](https://github.com/a1bext/task-manager-api)
 
-### 📫 Connect
-Always open to discussing software architecture, full-stack development, or the latest in tech.
+A Java 21 and Spring Boot API for personal task lists. It uses PostgreSQL, JWT authentication and paginated queries. [The tests](https://github.com/a1bext/task-manager-api/blob/main/src/test/java/com/example/taskmanager/TaskManagerApplicationTests.java) cover account registration, creating and deleting a task, and requests without a token. [View the CI runs](https://github.com/a1bext/task-manager-api/actions).
+
+### [DesktopLens](https://github.com/a1bext/desktop-lens)
+
+A Windows utility built with Python and PyQt5. Press **Ctrl + Shift + L** and select part of the screen to search with Google Lens. The tool uploads the selection to a third-party host before opening the results.
