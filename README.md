@@ -17,3 +17,7 @@ A Java 21 and Spring Boot API for personal task lists. It uses PostgreSQL, JWT a
 ### [DesktopLens](https://github.com/a1bext/desktop-lens)
 
 A Windows utility built with Python and PyQt5. Press **Ctrl + Shift + L** and select part of the screen to search with Google Lens. The tool uploads the selection to a third-party host before opening the results.
+
+### [Vigil](https://github.com/a1bext/vigil)
+
+A Python and SQLite dashboard for investigating unusual sign-ins. On 786 held-out synthetic events, its logistic regression model caught 46 of 54 anomalies and raised 13 false alarms. The dashboard lets you change the alert threshold and see which cases the model misses.
