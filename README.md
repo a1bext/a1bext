@@ -1,23 +1,19 @@
-# Hi, I'm Albert Jaison
+**Albert Jaison** · CSE undergrad ’29 · backend development & cybersecurity  
+I build APIs with Java and Node.js. My Python projects explore network traffic and unusual sign-ins.
 
-I'm a Computer Science and Engineering student graduating in 2029. I build APIs in Java and JavaScript and desktop tools in Python. I'm looking for a **Summer 2027 backend or software engineering internship**.
+[The Watcher demo](https://github.com/a1bext/the-watcher/blob/main/docs/demo.gif) · [Vigil model](https://github.com/a1bext/vigil/blob/main/vigil/model.py) · [Campus Care tests](https://github.com/a1bext/campus-care/blob/main/server/test/api.test.js)
 
-## Selected projects
+I’m looking for a **Summer 2027 internship** in backend or software engineering.
 
-### [Campus Care](https://github.com/a1bext/campus-care)
+### Projects
 
-Students report campus issues and follow their progress. Administrators assign work to campus teams and record resolutions. The Express API checks who owns each report, even when a student requests it directly by ID.
+- **[The Watcher](https://github.com/a1bext/the-watcher)** — Tracks bandwidth by app and flags connections to new addresses. `python · linux`
+- **[Vigil](https://github.com/a1bext/vigil)** — Flagged 46 of 54 unusual sign-ins in a synthetic test set, with 13 false alarms. `python · sqlite`
+- **[Campus Care](https://github.com/a1bext/campus-care)** — Students report campus issues and track progress as staff resolve them. `react · express · mongodb`
+- **[Task Manager API](https://github.com/a1bext/task-manager-api)** — Personal task lists with JWT authentication, sorting and pagination. `java · spring boot · postgresql`
+- **[DesktopLens](https://github.com/a1bext/desktop-lens)** — Select part of your Windows screen and upload it for a Google Lens search. `python · pyqt5`
 
-[See the 14 integration tests](https://github.com/a1bext/campus-care/blob/main/server/test/api.test.js), including checks for student privacy and administrator permissions.
+### Open Source Contributions
 
-### [Task Manager API](https://github.com/a1bext/task-manager-api)
-
-A Java 21 and Spring Boot API for personal task lists. It uses PostgreSQL, JWT authentication and paginated queries. [The tests](https://github.com/a1bext/task-manager-api/blob/main/src/test/java/com/example/taskmanager/TaskManagerApplicationTests.java) cover account registration, creating and deleting a task, and requests without a token. [View the CI runs](https://github.com/a1bext/task-manager-api/actions).
-
-### [DesktopLens](https://github.com/a1bext/desktop-lens)
-
-A Windows utility built with Python and PyQt5. Press **Ctrl + Shift + L** and select part of the screen to search with Google Lens. The tool uploads the selection to a third-party host before opening the results.
-
-### [Vigil](https://github.com/a1bext/vigil)
-
-A Python and SQLite dashboard for investigating unusual sign-ins. On 786 held-out synthetic events, its logistic regression model caught 46 of 54 anomalies and raised 13 false alarms. The dashboard lets you change the alert threshold and see which cases the model misses.
+- **microsoft/typespec** [#12895](https://github.com/microsoft/typespec/pull/12895) — Opened a draft PR with regression tests to keep relative paths like `.//models` from becoming absolute.
+- **hoppscotch/hoppscotch** [#6918](https://github.com/hoppscotch/hoppscotch/issues/6918) — Showed how a disabled header caused Hoppscotch to import JSON as plain text. [PR #6923](https://github.com/hoppscotch/hoppscotch/pull/6923) uses my proposed fix.
