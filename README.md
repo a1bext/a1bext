@@ -1,7 +1,6 @@
 **Albert Jaison** · CSE undergrad ’29 · backend development & cybersecurity  
 I build APIs with Java and Node.js. My Python projects explore network traffic and unusual sign-ins.
 
-[The Watcher demo](https://github.com/a1bext/the-watcher/blob/main/docs/demo.gif) · [Vigil model](https://github.com/a1bext/vigil/blob/main/vigil/model.py) · [Campus Care tests](https://github.com/a1bext/campus-care/blob/main/server/test/api.test.js)
 
 I’m looking for a **Summer 2027 internship** in backend or software engineering.
 
