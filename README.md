@@ -1,7 +1,6 @@
 **Albert Jaison** · CSE undergrad ’29 · backend development & cybersecurity  
 I build APIs with Java and Node.js. My Python projects explore network traffic and unusual sign-ins.
 
-
 I’m looking for a **Summer 2027 internship** in backend or software engineering.
 
 ### Projects
@@ -14,5 +13,6 @@ I’m looking for a **Summer 2027 internship** in backend or software engineerin
 
 ### Open Source Contributions
 
-- **microsoft/typespec** [#12895](https://github.com/microsoft/typespec/pull/12895) — Opened a draft PR with regression tests to keep relative paths like `.//models` from becoming absolute.
-- **hoppscotch/hoppscotch** [#6918](https://github.com/hoppscotch/hoppscotch/issues/6918) — Showed how a disabled header caused Hoppscotch to import JSON as plain text. [PR #6923](https://github.com/hoppscotch/hoppscotch/pull/6923) uses my proposed fix.
+- **[Microsoft TypeSpec · PR #12895](https://github.com/microsoft/typespec/pull/12895)** — Proposed a compiler fix to keep `.//models` relative and preserve Windows device paths like `//./pipe/x`. The PR includes regression tests for both and is under review.
+- **[Hoppscotch · Issue #6918](https://github.com/hoppscotch/hoppscotch/issues/6918)** — Traced a JSON import bug to a disabled `Content-Type` header in a Postman collection. [Approved PR #6923](https://github.com/hoppscotch/hoppscotch/pull/6923) implements my proposed fix.
+- **[FastAPI · Discussion #16995](https://github.com/fastapi/fastapi/discussions/16995)** — Shared a minimal example showing that `jsonable_encoder()` returns raw bytes for a compiled bytes regex, causing `json.dumps()` to fail.
