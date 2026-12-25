@@ -17,7 +17,6 @@ I’m looking for a **Summer 2027 internship** in backend or software engineerin
 
 - **[Elasticsearch · PR #171677](https://github.com/elastic/elasticsearch/pull/171677)** — Proposed a test that changes one field at a time to catch bugs in query profile comparisons.
 - **[Microsoft TypeSpec · PR #12895](https://github.com/microsoft/typespec/pull/12895)** — Submitted a fix and regression tests to keep `.//models` relative and preserve Windows device paths.
-- **[OmniEar · 4 commits](https://github.com/milan-kb/OmniEar/commits/main/?author=a1bext)** — Optimized audio processing and added a test to keep goose honks out of the traffic noise category.
 
 **Bug reports**
 
